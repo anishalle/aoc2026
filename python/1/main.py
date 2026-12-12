@@ -29,7 +29,7 @@ def main():
 
     nums = [int(x) for x in nums]
     c = Counter(nums)
-    res = sorted(c.keys(), reverse=True, key=lambda x: c[x])[:3]
+    res = sorted(c.keys(), reverse=True, key=lambda x: c[x])[-3:]
     print(res)
     res_int = 1
     for y in res:
