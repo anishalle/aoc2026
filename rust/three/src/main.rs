@@ -4,13 +4,7 @@ use std::fs;
 fn main() {
     let input = fs::read_to_string("input.txt").unwrap();
     let mut grid = HashSet::<(i32, i32)>::new();
-    for (i, v) in input
-        .lines()
-        .into_iter()
-        .collect::<Vec<_>>()
-        .iter()
-        .enumerate()
-    {
+    for (i, v) in input.lines().enumerate() {
         for (j, c) in v.chars().enumerate() {
             if c == '#' {
                 grid.insert((i as i32, j as i32));
